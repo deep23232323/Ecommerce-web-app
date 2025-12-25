@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing-Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+    .Listcart {
+        display: flex;
+        align-items: center;
+        margin-bottom: 10px;
+        border: 1px solid #ddd;
+        padding: 10px;
+        width: 400px;
+    }
+    .quantity-control {
+        padding-left: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 60px;
+        width: 90px;
+    }
+    .quantity-control span {
+        cursor: pointer;
+        font-size: 20px;
+        margin: 5px;
+    }
+    .remove-btn {
+        color: red;
+        cursor: pointer;
+        font-size: 24px;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body class="showcart">
+    
+    <header class="header" id="top">
+        <a href="#" class="logo"> <i class="fa fa-shopping-basket" aria-hidden="true"></i> Clothing</a>
+    <nav class="navbar">
+        <a  href="#home">Home</a>
+        <a  href="#features">Features</a>
+        <a  href="#gallery">Products</a>
+        <a  href="#Review">Reviews</a>
+        <a  href="#Contact">Contact</a>
+    </nav>
+    <div class="icons">
+       <div class="fa fa-bars" id="menu-btn"></div>
+       <div class="fa fa-search" id="search-btn"></div>
+       <div class="fa fa-shopping-cart" id="cart-btn"></div>
+       <div class="fa fa-user" id="login-btn"></div>
+       
+    </div>
+
+    <form class="search-form">
+        <input type="search" id="search-box" placeholder="search here.......">
+        <label for="search-box" class="fa fa-search"></label>
+
+    </form>
+    <div class="shopping-cart">
+       <div class="inner-cart ">
+        
+       </div>
+       
+    
+       
+    </div>
+    
+
+
+
+
+
+<form action="#" class="login-form">
+    <h3>Login Now</h3>
+    <input type="email" placeholder="Your email" class="box">
+    <input type="password" placeholder="Your password" class="box">
+    <p>Forgot Your Password ?<a href="#">Click here</a></p>
+    <p>Don't have an account ? <a href="#">create now</a></p>
+    <input type="submit" value="Login Now" class="submit-btn">
+
+</form>
+
+
+    </header>
+
+
+<section class="home" id="home">
+    <div>
+        
+    </div>
+    <div class="content" id="home">
+        <h1>
+            Ladies Wear </h1>
+            <h3>Shawls/Stalls/Hot sweaters/Winters suits</h3>
+        
+        <p>This is our <span class="order">online</span> store, where you can see<br> wide range of <span class="afford">Verities</span> </p>
+        <ul class="deals"><p>Here you will get:-</p>
+            <li>Best Qualities products</li>
+            <li>Affordable prices</li>
+            <li>Gud services</li>
+            <li>Offers and deals</li>
+            <li>And much more......................</li>
+        </ul>
+        <a href="#" class="shop-now">Shop Now</a>
+    </div>
+    <div>
+       
+    </div>
+</section>
+
+<section class="features" id="features">
+    <h1 class="heading"><strong> our </strong> <span>Features</span> </h1>
+
+    <div class="box-container">
+        <div class="box">
+            <img  src="images/features.png">
+            <h3>Quality Products</h3>
+            <p>Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit...
+
+            </p>
+            <a href="#" class="read-more">Read More</a>
+        </div>
+
+        <div class="box">
+            <img src="images/avail.png">
+            <h3>Easy Avilable</h3>
+            <p>Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit...
+
+            </p>
+            <a href="#" class="read-more">Read More</a>
+        </div>
+
+        <div class="box">
+            <img src="images/afford.png">
+            <h3>Affordable prices</h3>
+            <p>Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit...
+
+            </p>
+            <a href="#" class="read-more" id="read-more">Read More</a>
+        </div>
+    </div>
+</section>
+
+
+<section class="products">
+    <h1 class="heading"><strong> Our </strong>  <span>Products</span></h1>
+</section>
+
+
+<div id="gallery"></div>
+
+
+<footer>
+    <div class="footer">
+        <ul>
+            <a href="#home"><li>Back to top</li></a>
+            <a href="#features"><li>Features</li></a>
+            <a href="#shopping.html"><li>Go to shopping</li></a>
+            
+
+        </ul>
+        
+    </div>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

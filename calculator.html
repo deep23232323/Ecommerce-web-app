@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            height: 40px;
+            width: 40px;
+            border-radius: 50%;
+            background: #000;
+            display: flex;
+            justify-content: center;
+            color: aliceblue;
+            align-items: center;
+            margin-left: 20px;
+            margin-right: 10px;
+            margin-top: 0;
+           
+        }
+        button{
+            height: 40px;
+            width: 40px;
+            border-radius: 50%;
+            background: #000;
+            display: flex;
+            justify-content: center;
+            color: aliceblue;
+            align-items: center;
+            margin-left: 20px;
+            margin-right: 10px;
+        
+        }
+        input{
+            font-size: 22px;
+            color: white;
+            text-align: right; /* Aligns text to the right */
+            direction: rtl;
+           margin-right: 20px;
+            max-width: 300px;
+        }
+    </style>
+</head>
+<body style="display: flex; justify-content: center; align-items: center; background: #272727; height: 100vh;">
+    <div style="height: 420px; width: 300px; background: #383838; border-radius: 10px; ">
+        <input style=" width: 97%;padding-top: 30px; background-color:#383838; height: 60px; border-radius: 10px ;border-bottom: 2px solid black; border-top: none; border-right: none; border-left: none;">
+        <div style="display: flex; flex-wrap: wrap;margin-top: 30px;">
+            <p class="AC">
+                AC
+            </p>
+            <p class="de">
+                DE
+            </p>
+            <button class="btn">
+                %
+            </button>
+            <button class="btn">
+                /
+            </button>
+            <div style="display: flex; flex-wrap: wrap;row-gap: 15px;  ">
+                <button class="btn">
+                    7
+                </button>
+                <button class="btn">
+                    8
+                </button>
+                <button class="btn">
+                    9
+                </button>
+                <button class="btn">*</button>
+                <button class="btn">
+                    4
+                </button>
+                <button class="btn">
+                    5
+                </button>
+                <button class="btn">
+                    6
+                </button>
+                <button class="btn">-</button>
+                <button class="btn">
+                    1
+                </button>
+                <button class="btn">
+                    2
+                </button>
+                <button class="btn">
+                    3
+                </button>
+                <button class="btn">+</button >
+            </div>
+           <div style="display: flex; flex-wrap: wrap; margin-top: 15px;">
+            
+            <button>0</button>
+            <button>00</button>
+            <button>.</button>
+            <p class="equals" style="background-color: #e37515; border: 1px solid white;">=</p>
+           </div>
+        </div>
+    </div>
+    <script>
+      let buttons = document.querySelectorAll('.btn'); // Get all buttons
+let input = document.querySelector('input'); // Get input field
+
+buttons.forEach(button => {
+    button.onclick = () => {
+        input.value += button.innerText; // Set input value to the button text
+    };
+});
+let equal= document.querySelector(".equals");
+equal.addEventListener("click",()=>{
+    let str=eval(input.value);
+    input.value=str;
+
+})
+let AC = document.querySelector(".AC");
+AC.addEventListener("click", ()=> {
+    input.value = "";
+})
+
+
+    </script>
+</body>
+</html>
